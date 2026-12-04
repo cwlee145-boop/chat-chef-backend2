@@ -1,7 +1,7 @@
 import express from "express";
 import cors from "cors";
 import * as dotenv from "dotenv";
-import OpenAI from "OpenAI";
+import OpenAI from "openai";
 
 /** 설치할 패키지
  *  1. express : node.js를 사용해서 손쉽게 서버를 구성할 수 있도록 도와주는 라이브러리
