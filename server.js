@@ -86,7 +86,7 @@ app.post("/recipe", async (req, res) => {
       top_p: 1,
     });
     const data = [...messages, response.choices[0].message];
-    console.log("data", data);
+    // console.log("data", data);
     // 프론트엔드에게 보내는 응답
     res.json({ data });
   } catch (error) {
